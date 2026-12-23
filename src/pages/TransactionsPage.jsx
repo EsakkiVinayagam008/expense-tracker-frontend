@@ -85,8 +85,8 @@ export default function TransactionsPage({ mode }) {
           </button>
         </div>
 
-        <div className="grid-4" style={{ gap: 10 }}>
-          <div style={{ position: "relative" }}>
+        <div className="filter-bar">
+          <div style={{ position: "relative", minWidth: 0 }}>
             <Search
               size={15}
               style={{
@@ -141,28 +141,26 @@ export default function TransactionsPage({ mode }) {
             ))}
           </select>
 
-          <div style={{ display: "flex", gap: 8 }}>
-            <input
-              type="date"
-              className="form-control"
-              title="From date"
-              value={filters.date_from}
-              onChange={(e) => {
-                setPage(1);
-                setFilters({ ...filters, date_from: e.target.value });
-              }}
-            />
-            <input
-              type="date"
-              className="form-control"
-              title="To date"
-              value={filters.date_to}
-              onChange={(e) => {
-                setPage(1);
-                setFilters({ ...filters, date_to: e.target.value });
-              }}
-            />
-          </div>
+          <input
+            type="date"
+            className="form-control"
+            title="From date"
+            value={filters.date_from}
+            onChange={(e) => {
+              setPage(1);
+              setFilters({ ...filters, date_from: e.target.value });
+            }}
+          />
+          <input
+            type="date"
+            className="form-control"
+            title="To date"
+            value={filters.date_to}
+            onChange={(e) => {
+              setPage(1);
+              setFilters({ ...filters, date_to: e.target.value });
+            }}
+          />
         </div>
       </div>
 

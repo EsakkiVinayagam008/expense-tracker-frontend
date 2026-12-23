@@ -139,7 +139,7 @@ export default function ReportsPage() {
 
           <div className="form-group">
             <label className="form-label">Custom Range (Optional)</label>
-            <div style={{ display: "flex", gap: 6 }}>
+            <div className="date-range-pair">
               <input
                 type="date"
                 className="form-control"
